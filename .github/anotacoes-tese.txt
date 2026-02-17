@@ -1,0 +1,4 @@
+Cenário de teste:
+- Validar cadastro com dados válidos
+- Validar erro com email inválido
+- Validar campos obrigatórios
